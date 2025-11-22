@@ -1,0 +1,38 @@
+code,Nama,kategori,harga,jumlah
+01,Sabun,Body,3000,19
+02,Pertamax,Kebutuhan,12100,20
+03,Beras,Makanan Pokok,3000,35
+04,Beras,Makanan Pokok,9000,30
+05,Gula,Makanan Pokok,16000,28
+06,Garam,Makanan Pokok,4000,53
+07,Tepung,Makanan Pokok,6000,40
+08,Minyak goreng,Makanan Pokok,17000,90
+09,Sayuran,Produk Segar,5000,59
+10,Buah-buahan,Produk Segar,20000,14
+11,"Daging (ayam, sapi, ikan)",Produk Segar,15000,107
+12,Telur,Produk Segar,28000,95
+13,Roti,Makanan dan Minuman Siap Saji,15000,50
+14,Mie instan,Makanan dan Minuman Siap Saji,3500,200
+15,Sarden,Makanan dan Minuman Siap Saji,3000,80
+17,kaos kaki,perlengkapan sekolah,17000,5
+12,air,makanan dan inuam,1,1
+18,sosis,jajanan,1000,8
+code,Nama,kategori,harga,jumlah
+01,Sabun,Body,3000,19
+02,Pertamax,Kebutuhan,12100,20
+03,Beras,Makanan Pokok,3000,35
+04,Beras,Makanan Pokok,9000,30
+05,Gula,Makanan Pokok,16000,28
+06,Garam,Makanan Pokok,4000,53
+07,Tepung,Makanan Pokok,6000,40
+08,Minyak goreng,Makanan Pokok,17000,90
+09,Sayuran,Produk Segar,5000,59
+10,Buah-buahan,Produk Segar,20000,14
+11,"Daging (ayam, sapi, ikan)",Produk Segar,15000,107
+12,Telur,Produk Segar,28000,95
+13,Roti,Makanan dan Minuman Siap Saji,15000,50
+14,Mie instan,Makanan dan Minuman Siap Saji,3500,200
+15,Sarden,Makanan dan Minuman Siap Saji,3000,80
+17,kaos kaki,perlengkapan sekolah,17000,5
+12,air,makanan dan inuam,1,1
+18,sosis,jajanan,1000,8
